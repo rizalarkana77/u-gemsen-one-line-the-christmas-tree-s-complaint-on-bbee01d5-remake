@@ -34,7 +34,7 @@ LOAD = (
 # "the mess" -- the smallest possible evidence against it.
 # "Somehow" carries the tired disbelief, so the last words land
 # as the laugh instead of another item on the grievance list.
-TWIST = "I'm somehow the mess for dropping twelve needles."
+TWIST = "I'm somehow the mess for dropping a dozen needles."
 
 # Details the brief rewards must survive assembly.
 REQUIRED_DETAILS = (
@@ -44,7 +44,7 @@ REQUIRED_DETAILS = (
     "leaning star",
     "300 hot lights",
     "one-winged angel",
-    "twelve needles",
+    "a dozen needles",
 )
 
 
